@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="public/logo.svg" width="100" alt="Vite React Tailwind Template">
+</p>
+
 # vite-react-tailwind-template
 
 [![build](https://github.com/remarkablemark/vite-react-tailwind-template/actions/workflows/build.yml/badge.svg)](https://github.com/remarkablemark/vite-react-tailwind-template/actions/workflows/build.yml)
