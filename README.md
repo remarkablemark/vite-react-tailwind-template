@@ -10,6 +10,14 @@
 
 ⚡ Vite React Tailwind Template
 
+## Prerequisites
+
+[nvm](https://github.com/nvm-sh/nvm#installing-and-updating):
+
+```sh
+brew install nvm
+```
+
 ## Install
 
 Clone the repository:
