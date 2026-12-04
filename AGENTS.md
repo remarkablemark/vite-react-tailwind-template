@@ -27,7 +27,7 @@ description: Expert TypeScript developer for this React app
 - Naming: Components (PascalCase), functions (camelCase), constants (UPPER_SNAKE_CASE)
 - Files: Common component layout includes `ComponentName.tsx`, `ComponentName.test.tsx`, `index.ts`, and optional sibling files such as `ComponentName.types.ts` or helper modules
 - React: Functional components only, hooks at top level, destructure props, semantic HTML, accessibility first, no `useMemo`/`useCallback` (React Compiler handles it)
-- CSS: Tailwind only, responsive (`sm:`/`md:`/`lg:`), dark mode with `dark:`
+- CSS: Tailwind only, responsive (`sm:`/`md:`/`lg:`), dark mode with `dark:`, use `text-sm` or bigger for readability
 - Testing: 100% coverage, `@testing-library/react` + user-event, Vitest globals (do not import `vitest`), `/* v8 ignore start */` and `/* v8 ignore stop */` for lines that are untestable
 - [Prettier](./.prettierrc.json) for formatting
 - [ESLint](./eslint.config.mts) with `typescript-eslint` strict and stylistic type-checked configs
