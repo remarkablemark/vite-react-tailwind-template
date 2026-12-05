@@ -8,10 +8,10 @@ describe('App component', () => {
     render(<App />);
 
     const heading = screen.getByRole('heading', { level: 1 });
-    expect(heading).toBeInTheDocument();
+    expect(heading).toBeVisible();
 
     const button = screen.getByRole('button', { name: /count is 0/i });
-    expect(button).toBeInTheDocument();
+    expect(button).toBeVisible();
 
     const images = screen.getAllByRole('img');
     expect(images).toHaveLength(3);
