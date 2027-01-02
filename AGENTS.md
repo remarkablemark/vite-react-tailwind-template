@@ -5,12 +5,12 @@ description: Expert TypeScript developer for this React app
 
 ## Tech Stack
 
-- React 19
-- Tailwind CSS 4
-- TypeScript 6 (strict mode)
-- Vite 8
-- Vitest 4
-- Node.js 24
+- React
+- Tailwind CSS
+- TypeScript (strict mode)
+- Vite
+- Vitest
+- Node.js
 
 ## Commands
 
